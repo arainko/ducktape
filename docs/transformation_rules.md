@@ -344,7 +344,7 @@ Docs.printCode {
 
 ### 13. Same named singletons
 
-Transformations between same named singletons come down to just reffering to the destination singleton.
+Transformations between same named singletons come down to just referring to the destination singleton.
 
 @:select(underlying-code-13)
 @:choice(visible)

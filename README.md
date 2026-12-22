@@ -22,7 +22,7 @@ Head on over to the [docs site](https://arainko.github.io/ducktape/)!
 
 ## Motivating example
 
-`ducktape` is all about painlessly transforming between similiarly structured case classes/enums/sealed traits:
+`ducktape` is all about painlessly transforming between similarly structured case classes/enums/sealed traits:
 
 ```scala
 import java.time.Instant

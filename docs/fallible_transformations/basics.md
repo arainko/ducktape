@@ -10,7 +10,7 @@ import io.github.arainko.ducktape.*
 
 ### Introduction
 
-Sometimes our domains are modeled with refinement types (i.e. instead of using a plain `String` we declare a `NonEmptyString` that exposes a smart constructor that enforces certain invariants throughout the app) and fallible transformations are specifically geared towards making that usecase as lighweight as possible. Let's introduce a wire/domain pair of models that makes use of this pattern:
+Sometimes our domains are modeled with refinement types (i.e. instead of using a plain `String` we declare a `NonEmptyString` that exposes a smart constructor that enforces certain invariants throughout the app) and fallible transformations are specifically geared towards making that usecase as lightweight as possible. Let's introduce a wire/domain pair of models that makes use of this pattern:
 
 @:select(fallible-model)
 
@@ -98,7 +98,7 @@ There are two flavors of `Modes`:
 * `Mode.Accumulating` for error accumulation,
 * `Mode.FailFast` for the cases where we just want to bail at the very first sight of trouble.
 
-These will be used interchangably throughout the examples below, but if you want to go more in depth on those head on over to [definition of Mode](definition_of_transformer_fallible_and_mode.md)
+These will be used interchangeably throughout the examples below, but if you want to go more in depth on those head on over to [definition of Mode](definition_of_transformer_fallible_and_mode.md)
 
 * `Source#fallibleTo[Dest]` - for any two types `Source` and `Dest`, used to create a direct transformation between `Source` and `Dest` but taking into account all of the fallible transformations between the fields:
 

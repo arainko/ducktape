@@ -284,7 +284,7 @@ Docs.printCode(
 @:@
 
 ## Building custom instances of fallible transformers
-Life is not always lolipops and crisps and sometimes you need to write a typeclass instance by hand. Worry not though, just like in the case of total transformers, we can easily define custom instances with the help of the configuration DSL (which, let's write it down once again, is a superset of total transformers' DSL).
+Life is not always lollipops and crisps and sometimes you need to write a typeclass instance by hand. Worry not though, just like in the case of total transformers, we can easily define custom instances with the help of the configuration DSL (which, let's write it down once again, is a superset of total transformers' DSL).
 
 By all means go wild with the configuration options, I'm too lazy to write them all out here again.
 

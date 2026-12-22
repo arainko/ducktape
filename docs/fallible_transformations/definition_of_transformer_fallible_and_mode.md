@@ -57,7 +57,7 @@ Each one of these exposes one operation that dictates its approach to errors, `f
 
 For accumulating transformations `ducktape` provides instances for `Either` with any subtype of `Iterable` on the left side, so that eg. `Mode.Accumulating[[A] =>> Either[List[String], A]]` is available out of the box (under the subclass of `Mode.Accumulating.Either[String, List]`).
 
-For fail fast transformations, instances for `Option` (`Mode.FailFast.Option`) and `Either` (`Mode.FailFast.Either`) are avaiable out of the box.
+For fail fast transformations, instances for `Option` (`Mode.FailFast.Option`) and `Either` (`Mode.FailFast.Either`) are available out of the box.
 
 As for the purpose of the `Self[+A]` type member, it's to enable use cases like these:
 
@@ -77,7 +77,7 @@ Mode.Accumulating.either[String, List].locally {
 }
 ```
 
-...where repeatedly referring to the `F` wrapper becomes really unwieldly - that type is known to the compiler at each call site so we make it work for us in conjunction with `Mode.current` which summons the `Mode[F]` instance in the current implicit scope.
+...where repeatedly referring to the `F` wrapper becomes really unwieldy - that type is known to the compiler at each call site so we make it work for us in conjunction with `Mode.current` which summons the `Mode[F]` instance in the current implicit scope.
 
 @:callout(info)
 

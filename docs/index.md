@@ -28,7 +28,7 @@ import io.github.arainko.ducktape.*
 
 ## Motivating example
 
-`ducktape` is all about painlessly transforming between similiarly structured case classes/enums/sealed traits. If we were to define two really, really similar sets of case class and/or enums, eg. ones like these:
+`ducktape` is all about painlessly transforming between similarly structured case classes/enums/sealed traits. If we were to define two really, really similar sets of case class and/or enums, eg. ones like these:
 
 @:select(model)
 @:choice(wire)
