@@ -18,12 +18,13 @@ Run `sbt` and then use any of the following commands:
 
 * `compile`: compiles the code for all platforms
 * `test`: runs the tests for all platforms
-* `docs/mdoc`: compiles and recreates the `README.md` file
+* `docs/mdoc`: processes the documentation and checks its Scala examples
 * `scalafmtAll`: formats the code
 * `scalafmtSbt`: formats the build definition
 * `scalafixAll`: runs all scalafix rules
 
-### Updating the README.md
-The README.md file in the root of the repository is generated using `docs/mdoc` - to actually change this file you need to modify `docs/readme.md` and rerun `docs/mdoc` - after this task is done running you should be able to navigate `documentation/target/mdoc/readme.md` to access the modified file and copy it over to `README.md` in the root of the project. This process is pretty manual and cumbersome but I just can't be bothered to automate it.
+### Updating the documentation
 
-If you want to iterate on the process you can use `docs/mdoc --watch` to start a server that will automatically reload the docs after a change to a file.
+Edit the Markdown sources in [docs](docs/). For example, the quick start lives in [docs/index.md](docs/index.md). Run `docs/mdoc` in sbt to check the examples, as CI does.
+
+Use `docs/mdoc --watch` to rerun mdoc when you change a file. This task does not update the repository's root `README.md`.
